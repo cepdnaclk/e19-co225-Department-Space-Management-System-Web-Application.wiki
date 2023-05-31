@@ -17,6 +17,8 @@ A system to manage  the common spaces like labs , conference rooms , discussion 
 ## Problem
 Efficiently manage reservations in shared spaces such as labs, lecture rooms, conference rooms, etc. Unorganized reservations result in conflicts, multiple bookings, and difficulty tracking reservations. The unavailability of a responsible person to have administrative privileges over the booking may result in unauthorized changes and cancellations.
 
+***
+
 ## Requirement Analysis
 
 ### Features
