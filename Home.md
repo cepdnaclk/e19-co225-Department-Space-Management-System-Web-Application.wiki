@@ -1,4 +1,3 @@
-Welcome to the e19-co225-sharedspaces wiki!***
 # Department Space Management System - _**SharedSpaces**_
 ***
 
