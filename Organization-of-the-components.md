@@ -21,3 +21,40 @@ The web app will be used mainly by students, batch representatives, coordinators
 * Cancel a reservation
 * Notified if a reservation was cancelled, if the user is in that waiting list. 
 ***
+
+## Responsible Person
+
+### Who?
+A responsible person can be a lecturer or an instructor. They will be added to the system by the administrator. A respnsible person can login to the system using their existing workspace email address. A responsible person is “responsible” for a reservation made by a user. They have the authority to cancel a reservation that they are responsible for. Furthermore, a responsible person themself can reserve an available space. If they are in the waiting list the responsible person will be notified. 
+
+A responsible person can be thought of a subclass (a superset) of a user. 
+
+### Attributes
+* Name
+* Workspace Mail
+* Type
+* Date of Creation
+
+### Behaviors
+* Login/Logout
+* View all the reservations that they are responsible for
+* Edit all the reservations that they are responsible for
+* Cancel any reservations that they are responsible for
+* Notified if a reservation is cancelled, if they were in the waiting list
+* Check availability, and reserve a space if available
+* Check the reservation history of a given space
+*** 
+
+## Administrator
+
+### Who?
+The administrator is responsible for both managing users and content within the space management system. The admin can add or remove responsible persons, spaces, manually edit reservations, block spam users.. etc. 
+
+### Attributes
+* Name
+* Email Address (Dedicated mail addresses using a mail server)
+* Date of Creation
+
+### Behaviors
+
+
