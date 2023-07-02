@@ -1,38 +1,70 @@
 # Department Space Management System - _**SharedSpaces**_
 ***
 ## Table Of Contents
-1. [Overview](overview)
-2. [Problem](problem)
-3. [Proposed Solution](overview)
-4. [UI Design](overview)
-5. [Technology Infrastructure](overview)
-6. [Data Flow](overview)
-7. [Features and Functionalities](overview)
-8. [Project Team](project_team)
+
+
+1. [Overview](#overview)
+2. [Problem](#problem)
+3. [Proposed Solution](#solution)
+4. [UI Design](#ui_design)
+5. [Technology Infrastructure](#tech)
+6. [Data Flow](#data_flow)
+7. [Features and Functionalities](#features)
+8. [Project Team](#project_team)
+
 
 
 
 
 ## Overview
+
 <a name="overview"></a>
 A system to manage  the common spaces like labs , conference rooms , discussion  rooms and a lunch room in the department.  Lecturers and  instructors should have access to  book the common  spaces if they are available. As an example , Let’s say the lecturer  wants to book Computer Lab 01 but it is already booked in the particular time slot.  Then the lecturer can add him/her to the waiting list.  Whenever the previous reservation is canceled, the lecturer will get a notification about the cancellation with a request to confirm the reservation. Then the lecturer just has to confirm or cancel the reservation.
 
 
-***
 
 ## Problem
+
 <a name="problem"></a>
 Efficiently manage reservations in shared spaces such as labs, lecture rooms, conference rooms, etc. Unorganized reservations result in conflicts, multiple bookings, and difficulty tracking reservations. The unavailability of a responsible person to have administrative privileges over the booking may result in unauthorized changes and cancellations.
 
-***
 
-## Requirement Analysis
 
-### Features
+## Proposed Solution
+<a name="solution"></a>
+Develop a reservation management system with a proper user hierarchy to efficiently resolve scheduling conflicts. 
+
+
+
+## UI Design
+<a name="ui_design"></a>
+
+
+## Technology Infrastructure
+<a name="tech"></a>
+**For the design of the layouts, these technologies were used.**
+
+* Spring Boot
+* React
+* MySQL
+
+![tech_stack](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/tech.PNG)
+
+
+
+
+## Data Flow
+<a name="data_flow"></a>
+![data flow](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/data.PNG)
+
+
+
+
+## Features And Functionalities
+<a name="features"></a>
 
 #### Basic Features
-* A user can reserve any space in the department by specifying a responsible person using a drop-down option. 
-* User can edit their reservation details, but the availability should be recalculated. 
+* A user can reserve any space in the department by specifying a responsible person using a drop-down option.  
 * A reservation can only be canceled by the user who made the reservation or by the responsible person.
 * Users should be able to check the reservation history of space for a range within 30 days into the past and the future. 
 * If a user wants to reserve a space already reserved, they should be added to the waiting list for that reservation (if the time overlaps). 
@@ -41,15 +73,14 @@ Efficiently manage reservations in shared spaces such as labs, lecture rooms, co
 #### Additional Features
 * Detailed descriptions about available spaces(capacity, available facilities, etc.)
 * Users should be able to choose options according to their requirements(availability of labs, lecture rooms in a specific time slot, availability of a particular space in a specific day etc.)
-* Administrators should be able to edit the reservations according to priority(the owner of the reservation must be notified)
-* Responsible persons should be added to the system by the Administrator.
+
 * Provide suggestions about the available options when the requirements are provided.
 
-***
+
 ## Project Team
 <a name="project_team"></a>
 * E/19/094 - Mansitha Eashwara
 * E/19/129 - Kanishka Gunawardana
 * E/19/372 - Kaushitha Silva
 * E/19/408 - Sanduni Ubayasiri
-***
+
