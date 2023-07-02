@@ -34,6 +34,8 @@ Efficiently manage reservations in shared spaces such as labs, lecture rooms, co
 ## Proposed Solution
 <a name="solution"></a>
 Develop a reservation management system with a proper user hierarchy to efficiently resolve scheduling conflicts. 
+### Proposed Prototype
+![](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/prototype.jpeg)
 
 
 
