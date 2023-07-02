@@ -68,9 +68,9 @@ Develop a reservation management system with a proper user hierarchy to efficien
 #### Basic Features
 * A user can reserve any space in the department by specifying a responsible person using a drop-down option.  
 * A reservation can only be canceled by the user who made the reservation or by the responsible person.
-* Users should be able to check the reservation history of space for a range within 30 days into the past and the future. 
-* If a user wants to reserve a space already reserved, they should be added to the waiting list for that reservation (if the time overlaps). 
-* If a reservation is canceled, the next on the waiting list should be notified with a request to confirm the reservation. 
+* Users are able to check the reservation history of space for a range within 30 days into the past and the future. 
+* If a user wants to reserve a space already reserved, they are added to the waiting list for that reservation (if the time overlaps). 
+* If a reservation is canceled, the next on the waiting list is notified with a request to confirm the reservation. 
 
 #### Additional Features
 * Detailed descriptions about available spaces(capacity, available facilities, etc.)
