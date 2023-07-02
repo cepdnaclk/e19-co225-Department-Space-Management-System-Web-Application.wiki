@@ -11,7 +11,7 @@
 6. [Data Flow](#data_flow)
 7. [Features and Functionalities](#features)
 8. [Project Team](#project_team)
-
+9. [Links](#links)
 
 
 
@@ -63,6 +63,8 @@ Develop a reservation management system with a proper user hierarchy to efficien
 ## Features And Functionalities
 <a name="features"></a>
 
+### Features
+
 #### Basic Features
 * A user can reserve any space in the department by specifying a responsible person using a drop-down option.  
 * A reservation can only be canceled by the user who made the reservation or by the responsible person.
@@ -73,9 +75,25 @@ Develop a reservation management system with a proper user hierarchy to efficien
 #### Additional Features
 * Detailed descriptions about available spaces(capacity, available facilities, etc.)
 * Users should be able to choose options according to their requirements(availability of labs, lecture rooms in a specific time slot, availability of a particular space in a specific day etc.)
-
 * Provide suggestions about the available options when the requirements are provided.
 
+### Home page
+
+The home page of our department's space management system website displays a list of available spaces that can be reserved. Users can then proceed to the calendar section on the same page, where time slots are displayed for making reservations. To make a reservation, the user selects the desired space and specifies the date and time for the reservation. Once the reservation is confirmed, it is displayed in the corresponding time slot on the calendar. To access the reservation system, users are required to log in using their Google account credentials. This helps to ensure the security of the system and protect user information.
+
+![home](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/home1.PNG)
+
+Additionally, users can filter the available spaces by capacity and facilities, such as air conditioning (AC), projector and more.
+
+![filer](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/filter.jpeg)
+
+
+### Manage Reservations Page
+
+
+The "Manage Reservations" page on our department's space management system website provides users with information about confirmed reservations and waiting lists, along with their corresponding details. Additionally, users are able to cancel reservations from this page if needed. This page serves as a central hub for reservation management, allowing users to easily view and manage their reservations in one place.
+
+![manage res](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/manage_res.jpeg)
 
 ## Project Team
 <a name="project_team"></a>
@@ -83,4 +101,9 @@ Develop a reservation management system with a proper user hierarchy to efficien
 * E/19/129 - Kanishka Gunawardana
 * E/19/372 - Kaushitha Silva
 * E/19/408 - Sanduni Ubayasiri
+
+## Links
+<a name="links"></a>
+* [Project Repository](https://github.com/cepdnaclk/e19-co225-sharedspaces)
+* [Department of Computer Engineering](https://ce.pdn.ac.lk)
 
