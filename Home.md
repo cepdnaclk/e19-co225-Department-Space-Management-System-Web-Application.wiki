@@ -1,6 +1,6 @@
 # Department Space Management System - _**SharedSpaces**_
 ***
-[ORGANIZATION](Organization-of-the-components.md#organization)
+[ORGANIZATION](Organization-of-the-components#organization)
 
 ## Team Members
 * E/19/094 - Mansitha Eashwara
