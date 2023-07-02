@@ -105,5 +105,5 @@ The "Manage Reservations" page on our department's space management system websi
 ## Links
 <a name="links"></a>
 * [Project Repository](https://github.com/cepdnaclk/e19-co225-sharedspaces)
-* [Department of Computer Engineering](https://ce.pdn.ac.lk)
+* [Department of Computer Engineering](https://www.ce.pdn.ac.lk)
 
