@@ -1,5 +1,6 @@
 ***
 ## User
+<a name="organization"></a>
 
 ### What/Who?
 The web app will be used mainly by students, batch representatives, coordinators in charge, etc., to check availability and reserve common spaces on behalf of lecturers or for group projects. A user can sign in using their existing google workspace mail. Anyone with a valid engineering mail address can sign in to view and access the space management system. 
