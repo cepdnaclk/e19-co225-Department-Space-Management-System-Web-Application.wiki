@@ -1,22 +1,27 @@
 # Department Space Management System - _**SharedSpaces**_
 ***
-[ORGANIZATION](Organization-of-the-components#organization)
+## Table Of Contents
+1. [Overview](overview)
+2. [Problem](problem)
+3. [Proposed Solution](overview)
+4. [UI Design](overview)
+5. [Technology Infrastructure](overview)
+6. [Data Flow](overview)
+7. [Features and Functionalities](overview)
+8. [Project Team](project_team)
 
-## Team Members
-* E/19/094 - Mansitha Eashwara
-* E/19/129 - Kanishka Gunawardana
-* E/19/372 - Kaushitha Silva
-* E/19/408 - Sanduni Ubayasiri
-***
 
-## Description
-<a name="description"></a>
+
+
+## Overview
+<a name="overview"></a>
 A system to manage  the common spaces like labs , conference rooms , discussion  rooms and a lunch room in the department.  Lecturers and  instructors should have access to  book the common  spaces if they are available. As an example , Let’s say the lecturer  wants to book Computer Lab 01 but it is already booked in the particular time slot.  Then the lecturer can add him/her to the waiting list.  Whenever the previous reservation is canceled, the lecturer will get a notification about the cancellation with a request to confirm the reservation. Then the lecturer just has to confirm or cancel the reservation.
 
 
 ***
 
 ## Problem
+<a name="problem"></a>
 Efficiently manage reservations in shared spaces such as labs, lecture rooms, conference rooms, etc. Unorganized reservations result in conflicts, multiple bookings, and difficulty tracking reservations. The unavailability of a responsible person to have administrative privileges over the booking may result in unauthorized changes and cancellations.
 
 ***
@@ -39,3 +44,12 @@ Efficiently manage reservations in shared spaces such as labs, lecture rooms, co
 * Administrators should be able to edit the reservations according to priority(the owner of the reservation must be notified)
 * Responsible persons should be added to the system by the Administrator.
 * Provide suggestions about the available options when the requirements are provided.
+
+***
+## Project Team
+<a name="project_team"></a>
+* E/19/094 - Mansitha Eashwara
+* E/19/129 - Kanishka Gunawardana
+* E/19/372 - Kaushitha Silva
+* E/19/408 - Sanduni Ubayasiri
+***
