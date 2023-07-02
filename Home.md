@@ -9,9 +9,10 @@
 4. [UI Design](#ui_design)
 5. [Technology Infrastructure](#tech)
 6. [Data Flow](#data_flow)
-7. [Features and Functionalities](#features)
-8. [Project Team](#project_team)
-9. [Links](#links)
+7. [Back-End End Points](#backend)
+8. [Features and Functionalities](#features)
+9. [Project Team](#project_team)
+10. [Links](#links)
 
 
 
@@ -59,7 +60,89 @@ Develop a reservation management system with a proper user hierarchy to efficien
 ![data flow](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/data.PNG)
 
 
+## Back-End End Points
+<a name="backend"></a>
+### **waiting-controller**
 
+
+POST
+/waiting
+
+
+DELETE
+/waiting
+
+
+GET
+/waiting/user
+
+
+GET
+/waiting/slot
+
+
+GET
+/waiting/responsible
+
+### **reservation-controller**
+
+
+GET
+/reservation
+
+
+POST
+/reservation
+
+
+DELETE
+/reservation
+
+
+GET
+/reservation/user
+
+
+GET
+/reservation/responsible
+
+### **log-controller**
+
+
+POST
+/log
+
+### **authentication-controller**
+
+
+POST
+/auth/refresh-token
+
+
+POST
+/auth/authenticate
+
+
+### **space-controller**
+
+
+GET
+/space
+
+### **responsible-person-controller**
+
+
+GET
+/responsible
+
+***
+
+![](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/swagger1.jpeg)
+
+***
+
+
+![](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/swagger2.jpeg)
 
 ## Features And Functionalities
 <a name="features"></a>
