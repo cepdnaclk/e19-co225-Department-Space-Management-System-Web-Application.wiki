@@ -38,6 +38,7 @@ Develop a reservation management system with a proper user hierarchy to efficien
 
 ## UI Design
 <a name="ui_design"></a>
+![ui home](https://github.com/cepdnaclk/e19-co225-sharedspaces/blob/main/docs/images/ui%20design.jpeg)
 
 
 ## Technology Infrastructure
