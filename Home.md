@@ -65,74 +65,74 @@ Develop a reservation management system with a proper user hierarchy to efficien
 ### **waiting-controller**
 
 
-POST
-/waiting
+* POST
+ /waiting
 
 
-DELETE
-/waiting
+* DELETE
+ /waiting
 
 
-GET
-/waiting/user
+* GET
+ /waiting/user
 
 
-GET
-/waiting/slot
+* GET
+ /waiting/slot
 
 
-GET
+* GET
 /waiting/responsible
 
 ### **reservation-controller**
 
 
-GET
+* GET
 /reservation
 
 
-POST
+* POST
 /reservation
 
 
-DELETE
+* DELETE
 /reservation
 
 
-GET
+* GET
 /reservation/user
 
 
-GET
+* GET
 /reservation/responsible
 
 ### **log-controller**
 
 
-POST
+* POST
 /log
 
 ### **authentication-controller**
 
 
-POST
+* POST
 /auth/refresh-token
 
 
-POST
+* POST
 /auth/authenticate
 
 
 ### **space-controller**
 
 
-GET
+* GET
 /space
 
 ### **responsible-person-controller**
 
 
-GET
+* GET
 /responsible
 
 ***
