@@ -183,6 +183,7 @@ The "Manage Reservations" page on our department's space management system websi
 
 ## Project Team
 <a name="project_team"></a>
+### Group - 1
 * E/19/094 - Mansitha Eashwara
 * E/19/129 - Kanishka Gunawardana
 * E/19/372 - Kaushitha Silva
